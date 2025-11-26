@@ -1,0 +1,82 @@
+[
+    {
+        "id": "1",
+        "coverImage": "https://lh3.googleusercontent.com/LENzUxyoVSRKUEZrw6nG5cOajuDDnFaIQIbD3LW95HaLLNOW4IHHvpGl0nmCoyFpiQE93jtT2FJTJk2Oqg=w544-h544-l90-rj",
+        "title": "Graduation",
+        "artist": "Kanye West",
+        "year": 2007,
+        "genre": "Hip-Hop/Rap"
+    },
+    {
+        "id": "2",
+        "coverImage": "https://lh3.googleusercontent.com/kMrbZiHDjddAGv58UvL1T-I5ddCzUAAclrmIMaY3ty4-jAxHueE4pqJ-SX8o_ggXimkPMcsKxh9Ev45P9Q=w544-h544-l90-rj",
+        "title": "2014 Forest Hills Drive",
+        "artist": "J. Cole",
+        "year": 2014,
+        "genre": "Hip-Hop/Rap"
+    },
+    {
+        "id": "3",
+        "coverImage": "https://lh3.googleusercontent.com/L1iBW0CcjEQaXLP1coivJbjf7zSUncQ65_GpKHakOaRI81kS5pRV498PSg3VSmQg7LRMB0cJ6d-HzooO=w544-h544-l90-rj",
+        "title": "To Pimp a Butterfly",
+        "artist": "Kendrick Lamar",
+        "year": 2015,
+        "genre": "Hip-Hop/Rap"
+    },
+    {
+        "id": "4",
+        "coverImage": "https://lh3.googleusercontent.com/_XNR0tQJeSPCJu9gwgjzNrBj49jnTwo-5hgUORU6zsSJe0t8_0-WPsCcOuXnl8oYgkRnUM_R79TR_CYr=w544-h544-l90-rj",
+        "title": "Awaken, My Love!",
+        "artist": "Childish Gambino",
+        "year": 2016,
+        "genre": "R&B/Soul"
+    },
+    {
+        "id": "5",
+        "coverImage": "https://lh3.googleusercontent.com/dD8On_nCM192CC0logE1j-aCBUig1F6oBCrOYvC8L4SqPh5eZcaMbYFx2u0KGO2pjMRWZEdNp7k0ecCW=w544-h544-l90-rj",
+        "title": "In the Aeroplane Over the Sea",
+        "artist": "Neutral Milk Hotel",
+        "year": 1998,
+        "genre": "Indie Rock"
+    },
+    {
+        "id": "6",
+        "coverImage": "https://lh3.googleusercontent.com/CEFIvocPbLa479SM1xgzhKUebp_m4e4mInjQtDAASjKB3T8vJF8BvNJNnzaQ9nNaxD316162j3Xs-z3E=w544-h544-l90-rj",
+        "title": "Circles",
+        "artist": "Mac Miller",
+        "year": 2020,
+        "genre": "Hip-Hop/Rap"
+    },
+    {
+        "id": "7",
+        "coverImage": "https://lh3.googleusercontent.com/HVal6U-xElhq8fBSqlsB7A30zFeXxDbigq5ADD2g47zYkajUwlpe7XZpBP35VfexjQP4fgB5oeOs4Fj7=w544-h544-l90-rj",
+        "title": "An Evening with Silk Sonic",
+        "artist": "Silk Sonic, Bruno Mars & Anderson .Paak",
+        "year": 2021,
+        "genre": "R&B/Soul"
+    },
+    {
+        "id": "8",
+        "coverImage": "https://lh3.googleusercontent.com/oeqS763H5PDQ7RL3gUnJlvDgZx6MYr5VE7bV7MBanuv7hgB-98wF1JYy-KI-Zxurxc5trLpksuPNUcY=w544-h544-l90-rj",
+        "title": "GNX",
+        "artist": "Kendrick Lamar",
+        "year": 2025,
+        "genre": "Hip-Hop/Rap"
+    },
+    {
+        "id": "9",
+        "coverImage": "https://lh3.googleusercontent.com/N55arCGj69gtw6thXK8JUPisxoVYiwuIEQ7I6SGlkEyNcSJ7xIWPe76Vuu1SiUqRyx5w9qvR_zV8fV3CWQ=w544-h544-l90-rj",
+        "title": "Random Access Memories",
+        "artist": "Daft Punk",
+        "year": 2013,
+        "genre": "Electronic"
+    },
+    {
+        "id": "10",
+        "coverImage": "https://lh3.googleusercontent.com/BAl1FqoDaFrpWSSrr95Yjii4fJSeitdRcVt7f-uOVrhxQfmo5ActMNysFErQfI-CiOZR4GH2fePoVQtd=w544-h544-l90-rj",
+        "title": "In Rainbows",
+        "artist": "Radiohead",
+        "year": 2007,
+        "genre": "Alternative Rock"
+    }
+]

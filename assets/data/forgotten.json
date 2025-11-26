@@ -1,0 +1,121 @@
+[
+    {
+        "id": "1",
+        "coverImage": "https://lh3.googleusercontent.com/qrY7xjdjqL0FEneZKHk845JeeFjdWOgexUa_BhsUxskJ2iflhzpbofqGJZBcPHDGU9JjoZflE4yn3P74=w544-h544-l90-rj",
+        "title": "Voyaguer",
+        "artist": "Daft Punk",
+        "album": "Discovery",
+        "year": 2001,
+        "genre": "Electronic",
+        "duration": 300,
+        "reproductions": 5000,
+        "url": "https://www.example.com/song1.mp3"
+    },
+    {
+        "id": "2",
+        "coverImage": "https://lh3.googleusercontent.com/fPK49mTQwBuLuexcDQM3Xe0A595Ix6N-CuxS9LId_IzxSW4QeaCnxlECkDLGDvQYqfHcye_bRpJEoIXlcA=w544-h544-l90-rj",
+        "title": "Ser Hümano",
+        "artist": "Tiro de Gracia",
+        "album": "Ser Hümano!!",
+        "year": 2006,
+        "genre": "Hip-Hop/Rap",
+        "duration": 210,
+        "reproductions": 8750,
+        "url": "https://www.example.com/song2.mp3"
+    },
+    {
+        "id": "3",
+        "coverImage": "https://lh3.googleusercontent.com/qO0fDnWvKsxQPBvJTZV-IA3qSfpJ82lvqMYjKWhSP1me8Ca3CZV6QOGUkVr_aXnhTQdoYyj-UO_qCLtB=w544-h544-l90-rj",
+        "title": "De la Vida Como Película, Tragedia, Comedia y Ficción",
+        "artist": "Canserbero, Afromak",
+        "album": "Single De la Vida Como Película, Tragedia, Comedia y Ficción",
+        "year": 2011,
+        "genre": "Hip-Hop/Rap",
+        "duration": 317,
+        "reproductions": 9400
+    },
+    {
+        "id": "4",
+        "coverImage": "https://lh3.googleusercontent.com/CJHZnlB6qgHnQpVajDLsI995W6L65a5M2IllZj1c_KhXMzM33qDbb4EnFYiK9EGM7MA3paD0iwSvyxm7hg=w544-h544-l90-rj",
+        "title": "Eyes Without a Face",
+        "artist": "Billy Idol",
+        "album": "Rebel Yell",
+        "year": 1983,
+        "genre": "Rock/New Wave",
+        "duration": 240,
+        "reproductions": 15000,
+        "url": "https://www.example.com/song4.mp3"
+    },
+    {
+        "id": "5",
+        "coverImage": "https://lh3.googleusercontent.com/Wcg9o_mDAkJ6U_InK0MgBeHb6dedxcULCGFmIv_6JSuD54B6WGYnfHoSpMmhc5om17Fl3o1LgyYPjHCh=w544-h544-l90-rj",
+        "title": "What You Won't Do For Love",
+        "artist": "Bobby Caldwell",
+        "album": "Single What You Won't Do For Love",
+        "year": 1991,
+        "genre": "R&B/Soul",
+        "duration": 159,
+        "reproductions": 12000,
+        "url": "https://www.example.com/song5.mp3"
+    },
+    {
+        "id": "6",
+        "coverImage": "https://lh3.googleusercontent.com/aPKvJlUpWx0i61bLgr5VGYadl7jzK-mtJTt5utKUkZgjLB98IHqIaptWpsJpJQ-fLIYIZ0j7cJN2cYjs4Q=w544-h544-l90-rj",
+        "title": "Father Stretch My Hands Pt. 1",
+        "artist": "Kanye West",
+        "album": "The Life of Pablo",
+        "year": 2016,
+        "genre": "Hip-Hop/Rap",
+        "duration": 225,
+        "reproductions": 25000,
+        "url": "https://www.example.com/song6.mp3"
+    },
+    {
+        "id": "7",
+        "coverImage": "https://lh3.googleusercontent.com/8YZqnYRc52GUz0iyQTRZvzh8RSbCNTTC0NSrpRlKf8UfSyu87K7ziegM8aFfAyMgUXBisxT_weHb4pFE=w544-h544-l90-rj",
+        "title": "Take On Me",
+        "artist": "a-ha",
+        "album": "Hunting High and Low",
+        "year": 1985,
+        "genre": "Pop/New Wave",
+        "duration": 225,
+        "reproductions": 18000,
+        "url": "https://www.example.com/song7.mp3"
+    },
+    {
+        "id": "8",
+        "coverImage": "https://lh3.googleusercontent.com/URvHCfI2iyGAlAwqqBFeaFhU9DeKk_iuX40OIIIj8Zp0wIT3BVsJ2JRMwLLbUB9EZS7t7oDlMrI2S3OvGA=w544-h544-l90-rj",
+        "title": "Billie Jean",
+        "artist": "Michael Jackson",
+        "album": "Thriller",
+        "year": 1982,
+        "genre": "Pop/R&B",
+        "duration": 294,
+        "reproductions": 30000,
+        "url": "https://www.example.com/song8.mp3"
+    },
+    {
+        "id": "9",
+        "coverImage": "https://lh3.googleusercontent.com/BrZVIFcO_XZbT-wHp1XmcmAxJoIuqy2wQQ2K50UuW9f-T94POAPaJDN01H8Gor0O4_3ltotLLAg7h1_e=w544-h544-l90-rj",
+        "title": "Black Hole Sun",
+        "artist": "Soundgarden",
+        "album": "Superunknown",
+        "year": 1994,
+        "genre": "Rock/Grunge",
+        "duration": 325,
+        "reproductions": 22000,
+        "url": "https://www.example.com/song9.mp3"
+    },
+    {
+        "id": "10",
+        "coverImage": "https://lh3.googleusercontent.com/8MFj-k2DNUXPKOw8BawKI291ty1Wh8V4M3J6fiq4itWkjw34ncAem60h80eMzsD2XjczahdZEF69CQ8=w544-h544-l90-rj",
+        "title": "While My Guitar Gently Weeps",
+        "artist": "The Beatles",
+        "album": "The White Album",
+        "year": 1968,
+        "genre": "Rock",
+        "duration": 285,
+        "reproductions": 27000,
+        "url": "https://www.example.com/song10.mp3"
+    }
+]
